@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glory Store — Importez de Chine en toute sécurité, revendez avec profit</title>
+<meta name="description" content="Glory Store accompagne les particuliers et entrepreneurs d'Afrique de l'Ouest dans l'import depuis la Chine : sourcing sur-mesure, boutique de produits importés et formation à l'importation.">
+<meta name="theme-color" content="#0B1E3D">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230B1E3D%22/><text x=%2250%22 y=%2266%22 font-size=%2255%22 text-anchor=%22middle%22 fill=%22%23C9A227%22 font-family=%22Georgia%22>G</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Route progress indicator (signature element) -->
+<div class="route-progress" aria-hidden="true"><span id="routeProgressFill"></span></div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#accueil" class="brand" aria-label="Glory Store — Accueil">
+      <span class="brand-mark">G</span>
+      <span class="brand-word">Glory<em>Store</em></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+      <a href="#accueil" data-i18n="nav.home">Accueil</a>
+      <a href="#apropos" data-i18n="nav.about">À propos</a>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#boutique" data-i18n="nav.shop">Boutique</a>
+      <a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="lang-toggle" id="langToggle" aria-label="Changer de langue">FR / EN</button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Changer de thème">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5z"/></svg>
+      </button>
+      <button class="cart-btn" id="cartBtn" aria-label="Ouvrir le panier">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h2l2.2 12.2a2 2 0 0 0 2 1.6h8a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="9.5" cy="20.5" r="1.3"/><circle cx="17" cy="20.5" r="1.3"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="accueil">
+  <div class="hero-route" aria-hidden="true">
+    <svg viewBox="0 0 400 200" preserveAspectRatio="none">
+      <path id="heroRoutePath" d="M20,170 C 90,40 180,190 260,60 S 360,20 380,25" fill="none" stroke="url(#routeGrad)" stroke-width="1.4" stroke-dasharray="4 7"/>
+      <defs>
+        <linearGradient id="routeGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#C9A227" stop-opacity="0.9"/>
+          <stop offset="1" stop-color="#E8CD82" stop-opacity="0.9"/>
+        </linearGradient>
+      </defs>
+      <circle cx="20" cy="170" r="4" fill="#C9A227"/>
+      <circle cx="380" cy="25" r="4" fill="#E8CD82"/>
+    </svg>
+    <span class="route-label route-label--start" data-i18n="hero.china">Chine</span>
+    <span class="route-label route-label--end" data-i18n="hero.benin">Bénin</span>
+  </div>
+
+  <div class="hero-inner">
+    <p class="eyebrow" data-i18n="hero.eyebrow">Sourcing &amp; import Chine → Afrique de l'Ouest</p>
+    <h1 data-i18n="hero.title">Importez de Chine en toute sécurité,<br>revendez avec profit.</h1>
+    <p class="hero-sub" data-i18n="hero.subtitle">Glory Store accompagne étudiants, salariés et commerçants dans l'achat, le sourcing et la revente de produits importés — sans arnaque, avec une méthode claire.</p>
+    <div class="hero-cta">
+      <a href="#boutique" class="btn btn-gold" data-i18n="hero.ctaPrimary">Découvrir la boutique</a>
+      <a href="https://wa.me/2290156905036" target="_blank" rel="noopener" class="btn btn-ghost" data-i18n="hero.ctaSecondary">Parler à un expert</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ À PROPOS ============ -->
+<section class="section" id="apropos">
+  <div class="section-inner about-grid">
+    <div class="about-visual reveal" aria-hidden="true">
+      <div class="about-frame">
+        <span class="about-frame-line"></span>
+        <span class="about-initial">G</span>
+      </div>
+    </div>
+    <div class="about-text">
+      <p class="eyebrow reveal" data-i18n="about.eyebrow">Le fondateur</p>
+      <h2 class="reveal" data-i18n="about.title">Un e-commerçant qui importe pour lui, et pour vous.</h2>
+      <p class="reveal" data-i18n="about.p1">Glory Store est né d'une pratique concrète du terrain&nbsp;: achat de produits en Chine, revente en Afrique de l'Ouest, et accompagnement d'autres porteurs de projet dans leurs propres importations. Le fondateur est à la fois e-commerçant et agent de sourcing — il connaît les pièges du métier parce qu'il les a rencontrés.</p>
+      <p class="reveal" data-i18n="about.p2">Sa mission&nbsp;: rendre l'import Chine → Afrique accessible et sûr pour ceux qui débutent, en partageant une méthode testée plutôt que des promesses vagues.</p>
+      <ul class="about-points">
+        <li class="reveal"><span data-i18n="about.point1">Sécurité des transactions et des fournisseurs</span></li>
+        <li class="reveal"><span data-i18n="about.point2">Accompagnement humain, pas un service automatisé</span></li>
+        <li class="reveal"><span data-i18n="about.point3">Transparence sur les coûts et les délais</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section section--tinted" id="services">
+  <div class="section-inner">
+    <p class="eyebrow reveal" data-i18n="services.eyebrow">Ce que propose Glory Store</p>
+    <h2 class="reveal" data-i18n="services.title">Trois façons de travailler avec nous</h2>
+
+    <div class="services-grid">
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        </div>
+        <h3 data-i18n="services.card1.title">Sourcing sur-mesure</h3>
+        <p data-i18n="services.card1.text">Vous avez un produit précis en tête&nbsp;? Nous identifions le bon fournisseur en Chine, vérifions sa fiabilité et négocions pour vous.</p>
+        <a href="https://wa.me/2290156905036" target="_blank" rel="noopener" class="service-link" data-i18n="services.card1.cta">Demander un sourcing →</a>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>
+        </div>
+        <h3 data-i18n="services.card2.title">Revente de produits importés</h3>
+        <p data-i18n="services.card2.text">Un catalogue de produits déjà importés et vérifiés, prêts à être achetés directement ou revendus à votre tour.</p>
+        <a href="#boutique" class="service-link" data-i18n="services.card2.cta">Voir la boutique →</a>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <h3 data-i18n="services.card3.title">Formation digitale</h3>
+        <p data-i18n="services.card3.text">Un guide pratique pour apprendre, à votre rythme, comment importer sans erreur et sans vous faire arnaquer.</p>
+        <a href="#ebook" class="service-link" data-i18n="services.card3.cta">Découvrir le guide →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOUTIQUE ============ -->
+<section class="section" id="boutique">
+  <div class="section-inner">
+    <p class="eyebrow reveal" data-i18n="shop.eyebrow">Boutique</p>
+    <h2 class="reveal" data-i18n="shop.title">Le catalogue Glory Store</h2>
+    <p class="section-lead reveal" data-i18n="shop.lead">Des produits importés, sélectionnés et vérifiés — commandez directement ou en gros pour revendre.</p>
+
+    <!-- Featured ebook -->
+    <div class="ebook-feature reveal" id="ebook">
+      <div class="ebook-visual" aria-hidden="true">
+        <div class="ebook-cover">
+          <span class="ebook-cover-eyebrow" data-i18n="ebook.badge">Guide numérique</span>
+          <span class="ebook-cover-title" data-i18n="ebook.coverTitle">NE COMMANDEZ RIEN AVANT D'AVOIR LU CE GUIDE</span>
+        </div>
+      </div>
+      <div class="ebook-content">
+        <p class="eyebrow" data-i18n="ebook.eyebrow">Produit vedette</p>
+        <h3 data-i18n="ebook.title">NE COMMANDEZ RIEN AVANT D'AVOIR LU CE GUIDE</h3>
+        <p data-i18n="ebook.text">La méthode pratique pour trouver un produit rentable, choisir un fournisseur fiable, acheter sur Alibaba en sécurité et importer vers le Bénin sans erreur.</p>
+        <div class="ebook-price">3 125 FCFA</div>
+        <div class="ebook-actions">
+          <button class="btn btn-gold" id="ebookBuyNow" data-i18n="ebook.buyNow">Achat immédiat</button>
+          <button class="btn btn-outline" id="ebookAddCart" data-i18n="ebook.addCart">Ajouter au panier</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Filters -->
+    <div class="shop-filters reveal">
+      <div class="filter-group">
+        <label for="filterCategory" data-i18n="shop.filterCategory">Catégorie</label>
+        <select id="filterCategory">
+          <option value="all" data-i18n="shop.filterAll">Toutes</option>
+          <option value="accessoires" data-i18n="shop.catAccessories">Accessoires</option>
+          <option value="maison" data-i18n="shop.catHome">Maison</option>
+          <option value="tech" data-i18n="shop.catTech">Tech</option>
+          <option value="mode" data-i18n="shop.catFashion">Mode</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filterPrice" data-i18n="shop.filterPrice">Prix</label>
+        <select id="filterPrice">
+          <option value="all" data-i18n="shop.filterAll">Tous</option>
+          <option value="0-10000">0 – 10 000 FCFA</option>
+          <option value="10000-25000">10 000 – 25 000 FCFA</option>
+          <option value="25000-999999">25 000 FCFA +</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+  </div>
+</section>
+
+<!-- ============ PORTFOLIO ============ -->
+<section class="section section--tinted" id="portfolio">
+  <div class="section-inner">
+    <p class="eyebrow reveal" data-i18n="portfolio.eyebrow">Portfolio</p>
+    <h2 class="reveal" data-i18n="portfolio.title">Des produits déjà importés et revendus</h2>
+    <p class="section-lead reveal" data-i18n="portfolio.lead">Un aperçu concret du travail de sourcing réalisé — les visuels ci-dessous sont des emplacements à remplacer par les photos réelles des produits.</p>
+    <div class="portfolio-grid" id="portfolioGrid"></div>
+  </div>
+</section>
+
+<!-- ============ CONFIANCE ============ -->
+<section class="section" id="confiance">
+  <div class="section-inner">
+    <p class="eyebrow reveal" data-i18n="trust.eyebrow">Pourquoi nous faire confiance</p>
+    <h2 class="reveal" data-i18n="trust.title">Une approche pensée pour rassurer</h2>
+    <div class="trust-grid">
+      <article class="trust-card reveal">
+        <div class="trust-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l8 4v6c0 5-3.4 8.4-8 10-4.6-1.6-8-5-8-10V6l8-4z"/></svg>
+        </div>
+        <h3 data-i18n="trust.card1.title">Paiements sécurisés</h3>
+        <p data-i18n="trust.card1.text">Mobile Money et carte bancaire, avec des flux de paiement clairs et une confirmation à chaque étape.</p>
+      </article>
+      <article class="trust-card reveal">
+        <div class="trust-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3.4"/><path d="M4.5 20c1.4-3.8 4.3-5.8 7.5-5.8s6.1 2 7.5 5.8"/></svg>
+        </div>
+        <h3 data-i18n="trust.card2.title">Accompagnement humain</h3>
+        <p data-i18n="trust.card2.text">Chaque échange est traité personnellement, par message ou par appel — pas de réponse automatique impersonnelle.</p>
+      </article>
+      <article class="trust-card reveal">
+        <div class="trust-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        </div>
+        <h3 data-i18n="trust.card3.title">Transparence totale</h3>
+        <p data-i18n="trust.card3.text">Coûts, délais et étapes du sourcing sont expliqués clairement avant tout engagement, sans surprise.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section section--tinted" id="contact">
+  <div class="section-inner contact-grid">
+    <div class="contact-text">
+      <p class="eyebrow reveal" data-i18n="contact.eyebrow">Contact</p>
+      <h2 class="reveal" data-i18n="contact.title">Discutons de votre projet d'import</h2>
+      <p class="reveal" data-i18n="contact.lead">Une question sur un produit, un sourcing ou la formation&nbsp;? Écrivez-nous, la réponse vient directement du fondateur.</p>
+      <div class="contact-links reveal">
+        <a href="https://wa.me/2290156905036" target="_blank" rel="noopener" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.87.5 3.62 1.4 5.13L2 22l5.12-1.5a9.9 9.9 0 0 0 4.92 1.3h.01c5.46 0 9.9-4.45 9.9-9.9C21.95 6.45 17.5 2 12.04 2z"/></svg>
+          <span>WhatsApp — +229 01 56 90 50 36</span>
+        </a>
+        <a href="mailto:contact@glorystore.bj" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          <span>contact@glorystore.bj</span>
+        </a>
+        <a href="https://facebook.com" target="_blank" rel="noopener" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8.1h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.6 1.6-1.6h1.7V3.2C16.5 3.1 15.5 3 14.3 3c-2.5 0-4.2 1.5-4.2 4.3v2.4H7.4v3.2h2.7V21h3.4z"/></svg>
+          <span data-i18n="contact.facebook">Facebook — Glory Store</span>
+        </a>
+      </div>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm" novalidate>
+      <div class="form-row">
+        <label for="cfName" data-i18n="contact.name">Nom</label>
+        <input type="text" id="cfName" name="name" required>
+        <span class="form-error" data-i18n="contact.errorName">Veuillez indiquer votre nom.</span>
+      </div>
+      <div class="form-row">
+        <label for="cfEmail" data-i18n="contact.email">Email</label>
+        <input type="email" id="cfEmail" name="email" required>
+        <span class="form-error" data-i18n="contact.errorEmail">Veuillez indiquer un email valide.</span>
+      </div>
+      <div class="form-row">
+        <label for="cfMessage" data-i18n="contact.message">Message</label>
+        <textarea id="cfMessage" name="message" rows="4" required></textarea>
+        <span class="form-error" data-i18n="contact.errorMessage">Votre message ne peut pas être vide.</span>
+      </div>
+      <button type="submit" class="btn btn-gold" data-i18n="contact.send">Envoyer le message</button>
+      <p class="form-success" id="formSuccess" data-i18n="contact.success">Message envoyé. Nous revenons vers vous rapidement.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark">G</span>
+      <span class="brand-word">Glory<em>Store</em></span>
+      <p data-i18n="footer.tagline">Sourcing et import Chine → Afrique de l'Ouest.</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4 data-i18n="footer.navTitle">Navigation</h4>
+        <a href="#apropos" data-i18n="nav.about">À propos</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#boutique" data-i18n="nav.shop">Boutique</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.legalTitle">Informations légales</h4>
+        <a href="#" data-i18n="footer.terms">Conditions générales</a>
+        <a href="#" data-i18n="footer.privacy">Politique de confidentialité</a>
+        <a href="#" data-i18n="footer.legalNotice">Mentions légales</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.followTitle">Suivez-nous</h4>
+        <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://wa.me/2290156905036" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p data-i18n="footer.copyright">© 2026 Glory Store. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Panier">
+  <div class="drawer-header">
+    <h3 data-i18n="cart.title">Votre panier</h3>
+    <button class="drawer-close" id="cartClose" aria-label="Fermer">&times;</button>
+  </div>
+  <div class="drawer-body" id="cartItems">
+    <p class="cart-empty" id="cartEmpty" data-i18n="cart.empty">Votre panier est vide.</p>
+  </div>
+  <div class="drawer-footer">
+    <div class="cart-total-row">
+      <span data-i18n="cart.total">Total</span>
+      <strong id="cartTotal">0 FCFA</strong>
+    </div>
+    <button class="btn btn-gold btn-block" id="checkoutBtn" data-i18n="cart.checkout">Passer commande</button>
+  </div>
+</aside>
+
+<!-- ============ CHECKOUT MODAL ============ -->
+<div class="modal-overlay" id="checkoutOverlay">
+  <div class="modal checkout-modal" role="dialog" aria-modal="true" aria-label="Commande">
+    <button class="modal-close" id="checkoutClose" aria-label="Fermer">&times;</button>
+
+    <div class="checkout-step" id="stepInfo">
+      <h3 data-i18n="checkout.infoTitle">Vos informations</h3>
+      <form id="checkoutForm">
+        <div class="form-row">
+          <label for="coName" data-i18n="checkout.name">Nom complet</label>
+          <input type="text" id="coName" required>
+        </div>
+        <div class="form-row">
+          <label for="coPhone" data-i18n="checkout.phone">Téléphone</label>
+          <input type="tel" id="coPhone" required>
+        </div>
+        <div class="form-row">
+          <label for="coAddress" data-i18n="checkout.address">Adresse de livraison</label>
+          <input type="text" id="coAddress" required>
+        </div>
+        <button type="submit" class="btn btn-gold btn-block" data-i18n="checkout.continue">Continuer vers le paiement</button>
+      </form>
+    </div>
+
+    <div class="checkout-step" id="stepPayment" hidden>
+      <h3 data-i18n="checkout.paymentTitle">Mode de paiement</h3>
+      <p class="checkout-total" id="checkoutTotalDisplay"></p>
+      <div class="payment-options">
+        <button class="payment-btn" data-method="momo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20"/><circle cx="17" cy="14.5" r="1.4" fill="currentColor" stroke="none"/></svg>
+          <span data-i18n="checkout.momo">Mobile Money</span>
+        </button>
+        <button class="payment-btn" data-method="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 9.5h20"/></svg>
+          <span data-i18n="checkout.card">Carte bancaire</span>
+        </button>
+      </div>
+      <p class="payment-note" data-i18n="checkout.paymentNote">Le paiement est traité via un partenaire sécurisé (Kkiapay, CinetPay ou Wave). Cette démonstration simule le parcours.</p>
+      <button class="btn btn-outline btn-block" id="backToInfo" data-i18n="checkout.back">← Retour</button>
+    </div>
+
+    <div class="checkout-step" id="stepConfirm" hidden>
+      <div class="confirm-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#0B1E3D" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.6 2.6L16 9.5"/></svg>
+      </div>
+      <h3 data-i18n="checkout.confirmTitle">Commande confirmée</h3>
+      <p data-i18n="checkout.confirmText">Merci pour votre commande. Vous recevrez un message de confirmation avec les détails de livraison.</p>
+      <button class="btn btn-gold btn-block" id="closeConfirm" data-i18n="checkout.close">Fermer</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ PRODUCT MODAL ============ -->
+<div class="modal-overlay" id="productOverlay">
+  <div class="modal product-modal" role="dialog" aria-modal="true" aria-label="Produit">
+    <button class="modal-close" id="productClose" aria-label="Fermer">&times;</button>
+    <div class="product-modal-body" id="productModalBody"></div>
+  </div>
+</div>
+
+<!-- ============ WHATSAPP FLOAT ============ -->
+<a href="https://wa.me/2290156905036" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Contacter Glory Store sur WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.87.5 3.62 1.4 5.13L2 22l5.12-1.5a9.9 9.9 0 0 0 4.92 1.3h.01c5.46 0 9.9-4.45 9.9-9.9C21.95 6.45 17.5 2 12.04 2zm0 18.1h-.01a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .88.9-2.9-.2-.3a8.2 8.2 0 1 1 6.8 3.65z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
